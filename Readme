@@ -1,0 +1,14 @@
+1. jika ingin mencoba program, maka download database excel nya juga, 
+jika tidak pun tidak masalah karna program akan membuat file baru dengan nama yang sama
+
+2. Code pertemuan 5 dan 6 sama karna, tugas latihan pertemuan 5 saya inisiatif membuat table, dan ternyata di pertemuan 6 di pakai, karna itu code nya sama.
+Perintahnya berupa:
+- create untuk menambah data
+- read untuk melihat data
+- update untuk mengubah data
+- delete untuk menghapus data
+- exit untuk keluar dari program
+
+3. Untuk sistemProduk.py di gunakan untuk menambahkan produk, mengubah produk, atau mengubah data
+
+4. Untuk sistemPenjualan yang menjadi pusat tugas latihan ke 2 di pertemuan 5, user input dan data pembeliat masuk ke database, mengurangi stock produk, dan menampilkan uang yang harus di bayar
